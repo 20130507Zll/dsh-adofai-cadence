@@ -1,0 +1,8 @@
+node_modules/
+*.tgz
+*.tmp
+*.bak
+.DS_Store
+_build/
+_live_tools/
+*.local.*
