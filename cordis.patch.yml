@@ -1,0 +1,6 @@
+﻿# dsh-adofai-cadence (Cadence) — live ADOFAI autoplay backend for DeepSeek Harness.
+# Separate from dsh-adofai-player (offline .adofai timing); this one talks to a
+# running game. It is inert until a tool is called.
+- insert:
+    - id: adofai-cadence
+      name: dsh-adofai-cadence

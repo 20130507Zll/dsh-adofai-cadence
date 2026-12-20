@@ -1,0 +1,45 @@
+﻿{
+  "name": "dsh-adofai-cadence",
+  "version": "1.0.0",
+  "description": "Cadence：给 DeepSeek Harness 的《冰与火之舞》实时自动演奏引擎，读取运行中的谱面与时钟，用真实键盘输入演奏官方/工坊关卡。",
+  "license": "MIT",
+  "author": "lead (built for the user with DeepSeek Harness)",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./lib/telemetry.js": "./lib/telemetry.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "start-live.ps1",
+    "cordis.patch.yml",
+    "lib",
+    "engine/AdofaiLiveLibrary.dll",
+    "engine/run-live.ps1",
+    "engine/upstream-src",
+    "locale/*.json",
+    "docs",
+    "test",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none test/telemetry.test.mjs test/host.test.mjs"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.3.0-rc.4"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
